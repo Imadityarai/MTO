@@ -1,0 +1,9 @@
+{
+  "name": "iso-gen-monorepo",
+  "private": true,
+  "scripts": {
+    "dev": "echo 'Run the frontend and backend locally in their respective folders.' && cd frontend && npm install && npm run dev",
+    "build": "echo 'Monorepo project. Test locally.' && cd frontend && npm install && npm run build",
+    "start": "echo 'Done'"
+  }
+}

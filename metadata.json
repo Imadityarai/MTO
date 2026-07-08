@@ -1,0 +1,6 @@
+{
+  "name": "Isometric MTO Generator",
+  "description": "Automated Material Take-Off generator from piping isometric drawings using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
